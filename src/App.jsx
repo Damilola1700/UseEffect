@@ -8,7 +8,7 @@ import {Routes, Route } from "react-router-dom";
 import Products from "./pages/Home";
 import Productdetails from "./pages/Productdetails";
 import NotFound from "./pages/NotFound";
-import "./app.css"
+// import "./app.css"
 
 
 function App(){
